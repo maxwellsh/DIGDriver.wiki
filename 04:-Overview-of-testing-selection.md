@@ -76,7 +76,7 @@ PVAL_LOF_BURDEN: P-value of loss-of-function burden
 ```
 
 ## Interval driver model
-`DigDriver.py elementDriver --f-bed <PATH/TO/BED/FILE>` is used to analyze annotations composed of sets of genomic intervals defined as an annotation in a bed12 file. The format and requirements for the bed12 file are described [here](https://github.com/maxwellsh/DIGDriver/06:-Analyzing-new-interval-sets). A P-value is calculated for SNVs and indels both separately and together for each set of intervals.
+`DigDriver.py elementDriver --f-bed <PATH/TO/BED/FILE>` is used to analyze annotations composed of sets of genomic intervals defined as an annotation in a bed12 file. The format and requirements for the bed12 file are described [here](https://github.com/maxwellsh/DIGDriver/wiki/06:-Analyzing-new-interval-sets). A P-value is calculated for SNVs and indels both separately and together for each set of intervals.
 
 The recommended way to run the method is
 ```
@@ -118,7 +118,7 @@ PVAL_MUT_BURDEN: P-value of the combined SNV & indel burden in the element
 ```
 
 ## Mutation driver model
-`DigDriver.py elementDriver --f-sites <PATH/TO/SITES/FILE>` is used to analyze annotations composed of sets of possible mutations defined in a Dig mutation file. The format and requirements for the Dig mutation file are described [here](https://github.com/maxwellsh/DIGDriver/07:-Analyzing-new-mutation-sets). A P-value is calculated for the number of observed SNVs compared to the number expected.
+`DigDriver.py elementDriver --f-sites <PATH/TO/SITES/FILE>` is used to analyze annotations composed of sets of possible mutations defined in a Dig mutation file. The format and requirements for the Dig mutation file are described [here](https://github.com/maxwellsh/wiki/DIGDriver/07:-Analyzing-new-mutation-sets). A P-value is calculated for the number of observed SNVs compared to the number expected.
 
 The recommended way to run the method is
 ```
