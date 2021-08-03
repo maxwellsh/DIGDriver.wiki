@@ -118,7 +118,7 @@ PVAL_MUT_BURDEN: P-value of the combined SNV & indel burden in the element
 ```
 
 ## Mutation driver model
-`DigDriver.py elementDriver --f-sites <PATH/TO/SITES/FILE>` is used to analyze annotations composed of sets of possible mutations defined in a Dig mutation file. The format and requirements for the Dig mutation file are described [here](https://github.com/maxwellsh/wiki/DIGDriver/07:-Analyzing-new-mutation-sets). A P-value is calculated for the number of observed SNVs compared to the number expected.
+`DigDriver.py elementDriver --f-sites <PATH/TO/SITES/FILE>` is used to analyze annotations composed of sets of possible mutations defined in a Dig mutation file. The format and requirements for the Dig mutation file are described [here](https://github.com/maxwellsh/wiki/DIGDriver/wiki/07:-Analyzing-new-mutation-sets). A P-value is calculated for the number of observed SNVs compared to the number expected.
 
 The recommended way to run the method is
 ```
