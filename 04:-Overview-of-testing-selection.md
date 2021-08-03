@@ -1,7 +1,7 @@
 DigDriver offers several methods for testing sets of mutations across the genome for positive selection. 
 * [Gene driver model](https://github.com/maxwellsh/DIGDriver/wiki/04:-Overview-of-testing-selection#Gene-driver-model): analyzes coding sequence for a burden of observed mutations.
 * [Interval driver model](https://github.com/maxwellsh/DIGDriver/wiki/04:-Overview-of-testing-selection#Interval-driver-model): analyzes sets of intervals for a burden of observed mutations.
-* [Mutation driver model](https://github.com/maxwellsh/DIGDriver/04:-Overview-of-testing-selection#Mutation-driver-model): analyzes sets of possible SNVs for a burden of observed SNVs.
+* [Mutation driver model](https://github.com/maxwellsh/DIGDriver/wiki/04:-Overview-of-testing-selection#Mutation-driver-model): analyzes sets of possible SNVs for a burden of observed SNVs.
 
 Below we provide an overview of each of these methods including a description of the output files. In the following three pages, we then provide examples of using these methods to test sets of mutations using 1) existing annotations available on our data portal and 2) user-defined annotations.
 
