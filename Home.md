@@ -1,6 +1,6 @@
 # Welcome to Dig Driver
 
-This wiki will walk through the installation and use of DigDriver to identify cancer driver elements anywhere in the genome in a cancer cohort of interest. Tutorials will demonstrate how to run analyses from Sherman et al. 2021 (LINK). 
+This wiki will walk through the installation and use of DigDriver to identify cancer driver elements anywhere in the genome in a cancer cohort of interest. Tutorials will demonstrate how to run analyses from [Sherman et al. 2021](https://www.biorxiv.org/content/10.1101/2021.08.03.454669v1). 
 
 ## Getting Started
 Simply progress through the pages in the sidebar in order to install DigDriver, download necessary data files, and begin testing for positive selection.
