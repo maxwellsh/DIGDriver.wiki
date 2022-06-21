@@ -14,6 +14,15 @@ The results will be saved in a text file named `Pancan_SNV_MNV_INDEL.genes.resul
 
 ## Interval driver model
 
+The following noncoding elements are available as pretrained interval annotations:
+
+| Description  | Name of element model (`pretrain_key`) |
+| ------------- | ------------- |
+| All PCAWG noncoding elements analyzed in Rheinbay et al. 2020 Nature  | `PCAWG_all_elts`  |
+| All multi-exonic 5' UTRs with their splice regions | `utr5_w_splice`  |
+| The TP53 canonical 5'UTR with its splice regions | `TP53_5UTR` |
+| Missense mutations with CADD score<15 in genes in the MSK 230 IMPACT panel | `CADD_15_missense_MSK230` | 
+
 #### PCAWG noncoding regulatory elements
 ```
 DigDriver.py elementDriver \
@@ -51,6 +60,17 @@ DigDriver.py elementDriver \
 The results will be saved in a text file named `Pancan_SNV_MNV_INDEL.TP53_5utr.results.txt`. The output from this exact command is available as an example on our [data portal](http://cb.csail.mit.edu/cb/DIG/downloads/examples/PCAWG_ICGC_subset/).
 
 ## Mutation driver model
+
+The following noncoding elements are available as pretrained mutation annotations:
+
+| Description  | Name of element model (`pretrain_key`) |
+| ------------- | ------------- |
+| All canonical splice sites from SpliceAI (with delta score >0.2) | `spliceAI_canonical`  |
+| All cryptic splice sites from SpliceAI (with delta score >0.2) | `spliceAI_cryptic_all`  |
+| Noncoding cryptic splice sites from SpliceAI (with delta score >0.2) | `spliceAI_cryptic_noncoding` |
+| Coding cryptic splice sites from SpliceAI (with delta score >0.2) | `spliceAI_cryptic_coding` |
+| Activating oncogenic mutations from the Cancer Genome Interpreter | `cgi_activating_snvs` |
+| Missense SNVs with CADD score<15 in MSK 230 IMPACT panel genes | `CADD_15_missense_MSK230` |
 
 #### Canonical splice sites
 ```
