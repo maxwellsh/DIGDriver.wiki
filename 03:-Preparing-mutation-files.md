@@ -85,15 +85,15 @@ or the equivalent VCF (VCFs are 1-indexed)
 ```
 Then the equivalent six column bed file is:
 ```
-1    10506    10507  S1      C      A      S1
-1    10513    10514  S2      G      A      S2
-1    10528    10529  S3      T      -      S3
-1    10547    10548  S4      -      G      S4
+1    10506    10507      C      A      S1
+1    10513    10514      G      A      S2
+1    10528    10529      T      -      S3
+1    10547    10548      -      G      S4
 ```
 Annotating this six column bed file with `DigPreprocess.py annotMutationFile` will yield the following Dig Mutation File:
 ```
-1    10506    10507  S1      C      A      S1    .    Noncoding    C>A              CCT
-1    10513    10514  S2      G      A      S2    .    Noncoding    G>A              AGA
-1    10528    10529  S3      T      -      S3    .    INDEL        Noncoding_INDEL    .
-1    10547    10548  S4      -      G      S4    .    INDEL        Noncoding_INDEL    .
+1    10506    10507      C      A      S1    .    Noncoding    C>A              CCT
+1    10513    10514      G      A      S2    .    Noncoding    G>A              AGA
+1    10528    10529      T      -      S3    .    INDEL        Noncoding_INDEL    .
+1    10547    10548      -      G      S4    .    INDEL        Noncoding_INDEL    .
 ```
